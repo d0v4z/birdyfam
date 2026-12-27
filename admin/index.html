@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>Admin · Birdy-fam</title>
+<link rel="icon" href="/img/icon.png">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="/js/data.js"></script>
+<script>
+/* Birdy-fam admin settings. Prices are in US dollars. */
+window.ADMIN = {
+  site: 'birdyfam', name: 'Birdy-fam', color: '#d0000f', logo: '/img/icon.png', base: '/', siteUrl: '/',
+  badges: [['', 'None'], ['new', 'New']],
+  seed: function () { return JSON.parse(JSON.stringify(window.BIRDY)); }
+};
+</script>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
